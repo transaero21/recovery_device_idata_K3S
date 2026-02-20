@@ -6,12 +6,12 @@
 # 1 "<built-in>" 2
 # 1 "vendor/mediatek/proprietary/hardware/fstab/mt6765/fstab.in.mt6765" 2
 # 142 "vendor/mediatek/proprietary/hardware/fstab/mt6765/fstab.in.mt6765"
-/dev/block/platform/bootdevice/by-name/system /system ext4 ro wait,,avb=vbmeta,first_stage_mount
+/dev/block/platform/bootdevice/by-name/system /system ext4 ro wait,recoveryonly
 
-/dev/block/platform/bootdevice/by-name/vendor /vendor ext4 ro wait,,avb,first_stage_mount
+/dev/block/platform/bootdevice/by-name/vendor /vendor ext4 ro wait,recoveryonly
 
 
-/dev/block/platform/bootdevice/by-name/product /product ext4 ro wait,,avb,first_stage_mount
+/dev/block/platform/bootdevice/by-name/product /product ext4 ro wait,recoveryonly
 
 
 
@@ -46,9 +46,9 @@
 /dev/block/platform/bootdevice/by-name/lk2 /bootloader2 emmc defaults defaults
 /dev/block/platform/bootdevice/by-name/para /misc emmc defaults defaults
 
-/dev/block/platform/bootdevice/by-name/boot /boot emmc defaults first_stage_mount,nofail,
+/dev/block/platform/bootdevice/by-name/boot /boot emmc defaults defaults
 
-/dev/block/platform/bootdevice/by-name/recovery /recovery emmc defaults first_stage_mount,nofail,
+/dev/block/platform/bootdevice/by-name/recovery /recovery emmc defaults defaults
 # 198 "vendor/mediatek/proprietary/hardware/fstab/mt6765/fstab.in.mt6765"
 /dev/block/platform/bootdevice/by-name/logo /logo emmc defaults defaults
 /dev/block/platform/bootdevice/by-name/expdb /expdb emmc defaults defaults
